@@ -1,5 +1,15 @@
 # Vision Assist
 
+**Stack:** Expo / React Native, TypeScript, speech recognition + text-to-speech, haptics.
+
+An accessibility-first prototype exploring how a phone can help a visually impaired user check banknotes independently, with spoken guidance at every step.
+
+## What I built
+- Accessible navigation with spoken announcements, repeat/help voice commands, and haptic feedback
+- Permission-first camera flow: no capture, upload, or storage of images
+- Privacy-by-design: no server, no accounts, no analytics, no API keys
+
+
 Vision Assist is an Expo and React Native prototype for an accessible banknote-checking experience. It provides a camera preview, spoken feedback, haptic feedback, and a small set of guided screens.
 
 > **Current status:** Currency recognition and saved scan history are not implemented. The camera screen is a live preview only; it does not identify a banknote or save an image. Do not use this prototype to make financial decisions.
